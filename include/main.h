@@ -36,8 +36,10 @@
 #define PROS_USE_LITERALS
 
 #include "api.h"
-
+#include "subsystems.hpp"
+#include "autons.hpp"
 /**
+ *
  * You should add more #includes here
  */
 //#include "okapi/api.hpp"
